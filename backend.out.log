@@ -1,0 +1,11 @@
+INFO:     127.0.0.1:62765 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63366 - "GET /api/v1/wells HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63367 - "GET /api/v1/wells HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63368 - "POST /api/v1/wells/1/condition HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63369 - "POST /api/v1/wells/1/condition HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62568 - "GET /api/v1/wells/1/scenarios?scenario_type=operation_failure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62569 - "GET /api/v1/wells/1/scenarios?scenario_type=operation_failure HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53237 - "GET /api/v1/wells/1/scenarios?scenario_type=what_if HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51856 - "GET /api/v1/wells/1/scenarios?scenario_type=what_if HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57698 - "POST /api/v1/wells/1/simulate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57699 - "POST /api/v1/wells/1/simulate HTTP/1.1" 200 OK
